@@ -53,9 +53,9 @@ unq_day=data['day'].unique()
 print(unq_day)
 for day in unq_day:
     new_data=data.loc[data['day']==day]
-    avg_tota_bill=new_data['total_bill'].mean()
+    avg_total_bill=new_data['total_bill'].mean()
     avg_tip=new_data['tip'].mean()
-    print(f'Day:{day}, Average Total Bill: {avg_tota_bill:.2f}, Average Tip: {avg_tip:.2f}')
+    print(f'Day:{day}, Average Total Bill: {avg_total_bill:.2f}, Average Tip: {avg_tip:.2f}')
 
 
 unq_sex=data['sex'].unique()
@@ -64,7 +64,7 @@ print(unq_sex,'hello')
 print(unq_smoker)
 for sex in unq_sex:
     for smoker in unq_smoker:
-        new_data=data.loc[data['smoker']==smoker]
+        new_data=data.loc[(data['sex']==sex) & (data['smoker']==smoker)]
         avg_total_bill=new_data['total_bill'].mean()
         avg_tip=new_data['tip'].mean()
         print(f'sex:{sex}, smoker:{smoker}, Average Total Bill: {avg_total_bill:.2f}, Average Tip: {avg_tip:.2f}')

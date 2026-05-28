@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Do not ignore directory structures
+!*/
+
+# Whitelist start.py
+!python_revise/cyborg_autpmation/start.py
+
+# Whitelist .gitignore
+!.gitignore

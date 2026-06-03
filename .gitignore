@@ -9,3 +9,7 @@
 
 # Whitelist .gitignore
 !.gitignore
+
+# Whitelist cyborg-automation-task folder
+!cyborg-automation-task/
+!cyborg-automation-task/**

@@ -1,3 +1,4 @@
+from sklearn.linear_model import LogisticRegression
 import pandas as pd
 from sklearn.datasets import fetch_california_housing, load_breast_cancer
 from sklearn.model_selection import train_test_split
@@ -72,4 +73,7 @@ multi_model.fit(X_train_h_scaled, y_train_h)
 y_pred_multi = multi_model.predict(X_test_h_scaled)
 print(f"Multi Regression Model Performance:{y_pred_multi}")    
 print("-----------------logistic regression-----------------------------\n")
-logisic_model=lo
+logisic_model=LogisticRegression()
+logisic_model.fit(X_train_c_scaled,y_train_c)
+y_pred_logisic=logisic_model.predict(X_test_c_scaled)
+print(y_pred_logisic)

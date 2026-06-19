@@ -9,8 +9,8 @@ print(data)
 #the first look:
 # data.info()
 print(data.head(10))
-print(data['sex'].notnull())
-print(data.loc[data['sex'].notnull()])
+print(data['sex'].notnull(),'without loc')
+print(data.loc[data['sex'].notnull()],'with loc')
 # #data cleaning check
 has_missing_data=data.isnull().values.any()
 if has_missing_data:
@@ -31,7 +31,10 @@ data['party_size_category']=data['size'].apply(categorize_party)
 print(data[['party_size_category','size']].head(10))
 
 # #task 1.2:vectorized operations(numpy)
-total_bill_arr=data.loc[:,'total_bill'].values
+print("------------------------------task 1.2:vectorized operations(numpy)----------------------------")
+total_bill_arr=data.loc[:,'total_bill'] #it will give the total bill column in the form of array
+print(total_bill_arr,'total_bill_arr')
+print(type(total_bill_arr))
 for i in np.nditer(total_bill_arr):
     print(i)
 

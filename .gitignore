@@ -13,3 +13,7 @@
 # Whitelist cyborg-automation-task folder
 !cyborg-automation-task/
 !cyborg-automation-task/**
+
+# Whitelist Cyborg_automation_2 folder
+!python_revise/Cyborg_automation_2/
+!python_revise/Cyborg_automation_2/**
